@@ -355,7 +355,6 @@ It currently does not provide:
 * Distributed training
 * Production-level performance optimization
 
-For large-scale machine-learning systems, use established frameworks such as PyTorch, TensorFlow, or JAX.
 
 ## Purpose
 
