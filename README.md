@@ -358,9 +358,11 @@ It currently does not provide:
 
 ## Purpose
 
-This project demonstrates how automatic differentiation and basic neural-network components work internally.
+This project was created to apply and reinforce the concepts I learned from Andrej Karpathy’s educational material on neural networks, automatic differentiation, computation graphs, and backpropagation.
 
-It is intended for learning about:
+By implementing these components from scratch instead of relying on an existing deep-learning framework, I aimed to develop a clearer understanding of how neural-network training works internally.
+
+The project focuses on:
 
 * Computation graphs
 * Reverse-mode automatic differentiation
